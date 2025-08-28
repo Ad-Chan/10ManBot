@@ -1,7 +1,7 @@
 # 10 Man Bot
 
 This is my discord bot that reads a Faceit match page and moves discord users according to the 2 teams in the Faceit match.
-
+test
 
 10ManBot.py is the bot itself and handles all the commands necessary for functioning. There are two classes, userClass.py and userListClass.py. The user class is simply used to store each discord member's details, such as name and ID. The userList class is used to store all instances of User and the manipulation of them during runtime.
 
